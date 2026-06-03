@@ -1,0 +1,52 @@
+{% extends layout.html %}
+
+{% block contenido %}
+    <style>
+        .contenido{
+            width:500px;
+            background: #eea;
+            padding:1em;
+            margin:auto;  
+        }
+    </style>
+    
+    <h2>Comandas</h2>
+    
+    <table border=1>
+        <tr>
+            <th>Id</th>
+            <th>Fecha</th>
+            <th>Hora</th>
+            <th>Estatus</th>
+            <th>Agrega Producto</th>
+        </tr>
+        {% for c in comandas %}
+        
+        <tr>
+            <td align= "center"> {{c[0]}} </td>
+            <td> {{c[1]}} </td>
+            <td> {{c[2]}} </td>
+            <td>
+                <form method = "post">
+                    <input type="hidden" name="id" value="{{  c[0]  }}">
+                    <select  name = "estatus" >
+                        <option value="Abierta">Abierta</option>
+                        <option value="Cocina">En cocina</option>
+                        <option value="Pendiente">Pendiente</option>
+                        <option value="Entregada">Entregada</option>
+                        <option value="Ocultar">Ocultar</option>        
+                    </select>
+                    <input type = "submit" value="Actualizar">
+                </form>
+            </td>
+            <td>
+                <a href="/comandas/productos/{{0}}">Agregar</a>
+            </td>
+        </tr>        
+        
+        {%end%}
+    </table>    
+    <br>
+    <center><a href="/comandas/agregar">Agregar nueva comanda</a></center>
+    
+{% end %}

@@ -1,0 +1,69 @@
+{% extends layout.html %}
+
+{% block contenido %}
+
+ 
+    
+    <h2>Comandas</h2>
+    
+    <table border=1>
+        <tr>
+            <th>Id</th>
+            <th>Fecha</th>
+            <th>Hora</th>
+            <th>Estatus</th>
+           </tr>
+        {% for c in comandas %}
+        
+        <tr>
+          <td align= "center"> {{c[0]}} </td>
+          <td> {{c[1]}} </td>
+          <td> {{c[2]}} </td>
+          <td> {{c[3]}} </td>
+         
+        </tr>        
+        
+        {%end%}
+    </table>    
+    <br>  
+<h2>Productos</h2>
+
+<table border=1>
+  <tr>
+    <th>Id</th>
+    <th>Nombre</th>
+    <th>Precio</th>
+    
+  </tr>
+  
+  {% for c in productos %}
+    <tr>
+      <td align= "center"> {{c[0]}} </td>
+        
+      <td> {{c[1]}} </td>
+      <td> {{c[2]}} </td>
+     
+        
+    </tr>
+  {%end%}
+</table>    
+<br>  
+
+        
+<h2 align = "center">Agregar Productos a la Comanda</h2>
+  <form method = "post">
+    Cantidad
+    <br>
+    <input name="cantidad" type="number" required >
+    <br>
+    Producto_id
+    <br>
+    <input name="producto_id" type="number" required >
+    <br>
+    Comanda_id
+    <br>
+    <input name="comanda_id" type="number" required >
+    <br>
+    <input type = "submit">
+  </form>
+{% end %}

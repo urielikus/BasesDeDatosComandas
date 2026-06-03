@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.py": [
+      {
+        "id": "cff9e210-f396-4a68-88ca-ccb2ab7561de",
+        "line": 33,
+        "version": 1898,
+        "index": 1044
+      }
+    ],
+    "plantillas/productos_index.html": [
+      {
+        "id": "bb24563d-0508-45b1-9abb-24d0b6e4758e",
+        "line": 39,
+        "version": 80,
+        "index": 725
+      }
+    ]
+  }
+}

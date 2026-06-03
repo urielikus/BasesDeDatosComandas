@@ -1,0 +1,35 @@
+{% extends layout.html %}
+
+{% block contenido %}
+  <h2>Categorías</h2>
+
+<table border=1>
+  <tr>
+    <th>Id</th>
+    <th>Nombre</th>
+    <th>Editar</th>
+    <th>Borrar</th>
+  </tr>
+  {% for c in categorias %}
+    <tr>
+      <td align= "center"> {{c[0]}} </td>
+        
+      <td> {{c[1]}} </td>
+        
+      <td>
+          <a href="/categorias/editar/{{c[0]}}">
+              [Editar]
+          </a>
+      </td>
+        
+      <td>
+          <a href="/categorias/borrar/{{c[0]}}">
+              [Borrar]
+          </a>
+      </td>
+        
+    </tr>
+  {%end%}
+</table>
+<a href="/categorias/agregar">Agregar nueva categoria</a>
+{% end %}

@@ -1,0 +1,36 @@
+{% extends layout.html %}
+
+{% block contenido %}
+<table border=2>
+  <h2>Categorias Id</h2>
+    <tr>
+      <th>Id</th>
+      <th>Nombre</th>
+   </tr>
+  
+  {% for c in categorias %}
+    <tr>
+      <td> {{c[0]}}</td>
+      <td> {{c[1]}}</td>
+    </tr>
+  {% end %}
+</table>
+
+
+<h2 align = "center">Agregar productos</h2>
+  <form method = "post">
+    Nombre del nuevo producto:
+    <br>
+    <input name="nombre" type="text" required >
+    <br>
+    Precio:
+    <br>
+    <input name="precio" type="number" required >
+    <br>
+    Categoria_Id:
+    <br>
+    <input name="categorias_id" type="text" required >
+    <br>
+    <input type = "submit">
+  </form>
+{% end %}

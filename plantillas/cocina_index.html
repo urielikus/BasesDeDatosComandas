@@ -1,0 +1,33 @@
+{% extends layout.html %}
+
+{% block contenido %}
+  <h2>Cocina</h2>
+
+<table border=1>
+  <tr>
+    <th>Id</th>
+    <th>Fecha</th>
+    <th>Hora</th>
+    <th>Estatus</th>
+
+  </tr>
+  {% for c in comandas %}
+    <tr>
+      <td align= "center"> {{c[0]}} </td>  
+      <td> {{c[1]}} </td>
+      <td> {{c[2]}} </td>
+      <td>
+        <form method = "post">
+          <input type = "hidden" name="id" value = {{c[0]}}>
+      <select name="estatus">{{c[3]}}
+        <option value="cocina">En Cocina</option>
+        <option value = "pendiente">
+          Pendiente</option>
+          </select>
+          <input type = "submit" value = "Actualizar">
+        </form>
+      </td> 
+    </tr>
+  {%end%}
+</table>
+{% end %}

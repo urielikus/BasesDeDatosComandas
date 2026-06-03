@@ -1,0 +1,20 @@
+{% extends layout.html %}
+
+{% block contenido %}
+<h2 align = "center">Agregar una Comanda</h2>
+  <form method = "post">
+    Fecha
+    <br>
+    <input name="fecha" type="date" required >
+    <br>
+    Hora
+    <br>
+    <input name="hora" type="time" required >
+    <br>
+    Estatus
+    <br>
+    <input name="estatus" type="text" required >
+    <br>
+    <input type = "submit">
+  </form>
+{% end %}

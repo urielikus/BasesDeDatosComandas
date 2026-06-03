@@ -1,0 +1,59 @@
+<html>
+  <head>
+    <style>
+      *{
+        font-family: sans-serif;
+        text-align: center;
+      }
+      .menu{
+        background: darkcyan;
+        text-allign:center;
+        
+      }
+      .menu a{
+        color: white;
+        text-decoration:none;
+        padding: 3em;
+        line-height: 3em;
+      }
+      .contenido{
+        width:900px;
+        background: #eee;
+        padding:1em;
+        margin:auto;
+      }
+      table{
+        width:100%;
+      }
+      body {
+      background-image: url('https://e0.pxfuel.com/wallpapers/6/804/desktop-wallpaper-parthenon-abstract-cityscapes-vector-art-greek-landmarks-creative-greek-tourist-attractions-parthenon-drawing-athenian-acropolis-greece-europe-athens.jpg');
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        background-size: cover;
+      }
+    </style>
+    
+    <body>
+      <h1><FONT COLOR="brown">RESTAURANTE BAR ATENAS</FONT></h1>
+      <div class = "menu">
+        <a href="/">Bienvenida</a>
+        <a href="/menu">Menu</a>
+        <a href="/comandas">Comandas</a>
+        <a href="/categorias">Categorias</a>
+        <a href="/productos">Productos</a>
+        <a href="/cocina">Cocina</a>
+      </div>
+
+
+      <div class ="contenido">
+        {% block contenido %}
+          Este es el contenido principal
+        {% end %}
+      </div>
+
+
+
+      
+      <footer>All rights reserved ©</footer>
+    </body>
+</html>

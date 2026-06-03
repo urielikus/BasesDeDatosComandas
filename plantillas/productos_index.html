@@ -1,0 +1,39 @@
+{% extends layout.html %}
+
+{% block contenido %}
+  <h2>Productos</h2>
+
+<table border=1>
+  <tr>
+    <th>Id</th>
+    <th>Nombre</th>
+    <th>Precio</th>
+    <th>Categorias_Id</th>
+    <th>Editar</th>
+    <th>Borrar</th>
+  </tr>
+  {% for c in productos %}
+    <tr>
+      <td align= "center"> {{c[0]}} </td>
+        
+      <td> {{c[1]}} </td>
+      <td> {{c[2]}} </td>
+      <td> {{c[3]}} </td>
+            
+      <td>
+          <a href="/productos/editar/{{c[0]}}">
+              [Editar]
+          </a>
+      </td>
+        
+      <td>
+          <a href="/productos/borrar/{{c[0]}}">
+              [Borrar]
+          </a>
+      </td>
+        
+    </tr>
+  {%end%}
+</table>
+<a href="/productos/agregar">Agregar nuevo producto</a>
+{% end %}

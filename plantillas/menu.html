@@ -1,0 +1,55 @@
+{% extends layout.html %}
+
+
+{% block contenido %}
+
+<table border=2  
+  <h2>Categorias Id</h2>
+    <tr>
+      <th>Id</th>
+      <th>Nombre</th>
+     
+   </tr>
+  
+  {% for c in categorias %}
+    <tr>
+      <td> {{c[0]}}</td>
+      <td> {{c[1]}}</td>
+    </tr>
+  {% end %}
+</table>
+
+<style>
+.contenido{
+        width:350px;
+        background: #eff;
+        padding:1em;
+        margin:auto;  
+}
+  </style>
+
+<table border = 2>
+  <h2>Productos</h2>
+  <tr>
+      <th>Nombre</th>
+      <th>Precio</th>
+      <th>Categoria_id</th>
+
+     
+      </tr>
+      {% for c in productos %}
+    <tr>
+      <td> {{c[0]}}</td>
+      <td> {{c[1]}}</td>
+      <td> {{c[2]}}</td>
+     
+    </tr>
+ 
+    {% end %}
+ 
+</table>
+
+</div>
+
+{% end %}
+  

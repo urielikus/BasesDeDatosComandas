@@ -1,0 +1,12 @@
+{% extends layout.html %}
+
+{% block contenido %}
+<h2 align = "center">Agregar categorias</h2>
+  <form method = "post">
+    Nombre de la nueva categoria a editar:
+    <br>
+    <input name="nombre" type="text" required value="{{catego[1]}}">
+    <br>
+    <input type = "submit">
+  </form>
+{% end %}

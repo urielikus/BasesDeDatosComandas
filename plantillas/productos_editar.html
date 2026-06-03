@@ -1,0 +1,20 @@
+{% extends layout.html %}
+
+{% block contenido %}
+<h2 align = "center">Editar producto</h2>
+  <form method = "post">
+    Nombre del producto a editar:
+    <br>
+    <input name="nombre" type="text" required value="{{produ[1]}}">
+    <br>
+    Nuevo Precio
+    <br>
+    <input name="precio" type="number" required value="{{produ[2]}}">
+    <br>
+    Nueva Categoria_Id
+    <br>
+    <input name="categorias_id" type="texto" required value="{{produ[3]}}">
+    <br>
+    <input type = "submit">
+  </form>
+{% end %}
